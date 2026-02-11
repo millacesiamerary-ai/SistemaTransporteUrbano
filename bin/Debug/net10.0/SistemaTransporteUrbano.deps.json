@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SistemaTransporteUrbano/1.0.0": {
+        "runtime": {
+          "SistemaTransporteUrbano.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SistemaTransporteUrbano/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

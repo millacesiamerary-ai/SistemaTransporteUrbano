@@ -1,0 +1,14 @@
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\bin\Debug\net10.0\SistemaTransporteUrbano.exe
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\bin\Debug\net10.0\SistemaTransporteUrbano.deps.json
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\bin\Debug\net10.0\SistemaTransporteUrbano.runtimeconfig.json
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\bin\Debug\net10.0\SistemaTransporteUrbano.dll
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\bin\Debug\net10.0\SistemaTransporteUrbano.pdb
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.AssemblyInfoInputs.cache
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.AssemblyInfo.cs
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.csproj.CoreCompileInputs.cache
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.dll
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\refint\SistemaTransporteUrbano.dll
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.pdb
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\SistemaTransporteUrbano.genruntimeconfig.cache
+C:\Users\Usuaruio\Desktop\Cesia POO\SistemaTransporteUrbano\SistemaTransporteUrbano\obj\Debug\net10.0\ref\SistemaTransporteUrbano.dll
